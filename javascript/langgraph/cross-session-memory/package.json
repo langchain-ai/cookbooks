@@ -1,0 +1,20 @@
+{
+  "name": "langgraph-cross-session-memory",
+  "version": "1.0.0",
+  "description": "LangGraph agent with persistent cross-session memory using RetainDB",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "demo": "tsx src/demo.ts"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.0",
+    "@langchain/langgraph": "^0.2.0",
+    "@langchain/openai": "^0.3.0",
+    "@retaindb/sdk": "^4.6.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
