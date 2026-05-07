@@ -1,0 +1,6 @@
+langgraph
+langchain
+langchain-core
+langchain-openai
+langchain-scavio
+python-dotenv
